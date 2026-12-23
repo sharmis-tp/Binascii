@@ -33,3 +33,7 @@ Rust implementation of useful binascii functions.
 - This library was written with security in mind, and includes unit tests to prevent vulnerabilities found in many other implementations (many can be found [here](https://www.google.com/search?q=site%3Acvedetails.com+"base64"+inurl%3Acve&oq=site%3Acvedetails.com+"base64"+inurl%3Acve)).
 - There are no "unsafe" blocks, such blocks are forbidden.
 - `no-std` is supported for your bare-metal & embedded projects.
+
+## Credits
+
+This is a copy of [binascii-rs](https://github.com/naim94a/binascii-rs) by Naim A. See [LICENSE.txt](LICENSE.txt).
